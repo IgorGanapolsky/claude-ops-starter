@@ -1,0 +1,19 @@
+{
+  "name": "claude-ops-starter",
+  "description": "Free starter pack of Claude Code workflows for small businesses on QuickBooks. Includes Monday Financial Pulse and Overdue Invoice Chaser. Full 5-workflow pack at https://iganapolsky.gumroad.com/l/claude-ops-workflow-pack",
+  "version": "0.1.0",
+  "author": {
+    "name": "Igor Ganapolsky",
+    "email": "iganapolsky@gmail.com"
+  },
+  "homepage": "https://github.com/IgorGanapolsky/claude-ops-starter",
+  "license": "MIT",
+  "keywords": [
+    "claude",
+    "small-business",
+    "quickbooks",
+    "bookkeeping",
+    "finance",
+    "ops"
+  ]
+}
