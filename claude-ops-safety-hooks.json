@@ -1,0 +1,25 @@
+{
+  "schema": "thumbgate.claude-ops-safety-pack/1",
+  "description": "Deterministic PreToolUse safety rules enforcing Draft-don't-send, Read-don't-mutate, and Zero-Secret-Leak for Claude-Ops QuickBooks/HubSpot/PayPal/Canva workflows.",
+  "rules": [
+    {
+      "id": "claude-ops-draft-dont-send",
+      "mode": "deny",
+      "reason": "Draft, don't send: outbound customer invoice/dunning sends require explicit human review.",
+      "patterns": ["send-invoice", "send_invoice", "dunning.*--send", "hubspot.*--send-email"]
+    },
+    {
+      "id": "claude-ops-read-dont-mutate-books",
+      "mode": "deny",
+      "reason": "Read, don't mutate: QuickBooks/ledger write or delete operations are blocked without manual approval.",
+      "patterns": ["quickbooks.*(delete|void|mutate|write)", "DROP\\s+TABLE", "DELETE\\s+FROM"]
+    },
+    {
+      "id": "claude-ops-no-secret-exfil",
+      "mode": "deny",
+      "reason": "Credential guard: never print or exfiltrate QuickBooks, HubSpot, PayPal, or OAuth tokens.",
+      "patterns": ["curl.*(QUICKBOOKS|HUBSPOT|PAYPAL|STRIPE|OAUTH).*TOKEN", "cat\\s+.*\\.env"]
+    }
+  ],
+  "install": "https://thumbgate.ai/install?utm_source=gumroad&utm_medium=claude_ops_addon"
+}

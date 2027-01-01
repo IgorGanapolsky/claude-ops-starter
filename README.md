@@ -45,6 +45,14 @@ Plus a 60-minute setup guide, security & permissions checklist, and common pitfa
 **$49 one-time, 100% refundable** if you don't see ≥2 hours/week saved:
 👉 **https://iganapolsky.gumroad.com/l/claude-ops-workflow-pack**
 
+## Enforce "Draft, Don't Send" in Code (ThumbGate PreToolUse Hooks)
+
+Prompt instructions fade as sessions grow. This repo now includes `claude-ops-safety-hooks.json` and pairs natively with **[ThumbGate](https://thumbgate.ai/install?utm_source=claude_ops_starter&utm_medium=readme)** — deterministic local `PreToolUse` guardrails that block unapproved sends, book mutations, and `.env` leaks before execution.
+
+- **Free 60-second CLI install:** https://thumbgate.ai/install?utm_source=claude_ops_starter&utm_medium=readme
+- **Full Claude-Ops Workflow Pack ($49, now with deterministic safety hooks):** https://iganapolsky.gumroad.com/l/claude-ops-workflow-pack
+- **ThumbGate 2027 Production Guardrail Pack ($29 on Gumroad):** https://iganapolsky.gumroad.com/l/vcrho
+
 ## Who this is for
 
 - Solo founders + 1-15 person agencies on Mac
